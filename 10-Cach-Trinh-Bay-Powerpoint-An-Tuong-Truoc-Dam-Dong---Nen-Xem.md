@@ -49,6 +49,15 @@ Chúng tôi có hơn 100 mẫu Slide powerpoint sẵn và các bạn chỉ việ
 
 
 
+CÁC BÀI CÙNG CHỦ ĐỀ POWERPOINT GIÚP BẠN NÂNG CAO KIẾN THỨC:
 
+- 3 cách chuyển word sang powerpoint online thành công nhất
+[https://www.flickr.com/groups/3962846@N21/discuss/72157697572663192/](https://www.flickr.com/groups/3962846@N21/discuss/72157697572663192/)
+
+- Cách xóa trang trong Microsoft Powerpoint chuẩn nhất
+[https://medium.com/@microsoft0ffice/cach-xoa-trang-trong-powerpoint-b6f95460131d](https://medium.com/@microsoft0ffice/cach-xoa-trang-trong-powerpoint-b6f95460131d)
+
+- Cách cho chữ chạy từng dòng trong Powerpoint
+[https://thuthuatoffice.quora.com/Cach-cho-chu-chay-tung-dong-trong-Powerpoint](https://thuthuatoffice.quora.com/Cach-cho-chu-chay-tung-dong-trong-Powerpoint)
 
 
